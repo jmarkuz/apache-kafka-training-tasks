@@ -52,7 +52,7 @@ services:
       - kafka
 
   postgresql:
-    image: postgres:14
+    image: postgres:19
     hostname: postgresql
     container_name: postgresql
     environment:
